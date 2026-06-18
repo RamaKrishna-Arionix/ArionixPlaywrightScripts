@@ -20,8 +20,9 @@ test.only('test', async ({ page }, testInfo) => {
   await page.getByRole('button', { name: 'SU Super Admin admin@arionx.' }).click();
   //  await captureScreenshot(page, testInfo, 'Sign out-page', true);
   await page.getByRole('menuitem', { name: 'Sign out' }).click();
-
   
+  
+
 });
 
 
