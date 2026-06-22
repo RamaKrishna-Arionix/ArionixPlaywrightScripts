@@ -5,7 +5,8 @@ import { captureScreenshot } from '../Utils/screenshotHelper';
 
 test.only('test', async ({ page }, testInfo) => {
   await page.goto(loginData.Url);
-  await page.getByRole('textbox', { name: 'Email' }).click();
+  // await page.getByRole('textbox', { name: 'Email' }).click();
+  await page.locator('[type="email"]').click();
   await page.getByRole('textbox', { name: 'Email' }).fill(loginData.Email);
   await page.getByRole('textbox', { name: 'Password' }).click();
   await page.getByRole('textbox', { name: 'Password' }).fill(loginData.Password);
